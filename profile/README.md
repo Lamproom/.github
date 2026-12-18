@@ -31,6 +31,6 @@ Each app here puts one lamp in the bar. Click it and a drawer slides out of that
 | <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/bar-anchor/mark.svg" width="32" alt="bar-anchor"> | [bar-anchor](https://github.com/Lamproom/bar-anchor) | The library under every drawer: it opens the panel from the icon you clicked |
 | <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/lamproom/mark.svg" width="32" alt="brand"> | [brand](https://github.com/Lamproom/brand) | Canonical marks, outlined wordmarks, social cards, color tokens and fonts for the suite |
 
-When they reach the AUR the packages are named `lamproom-<app>` (`lamproom-switchyard`, `lamproom-tannoy-bin`). Until then each README says how to install it.
+On Arch, `paru -S lamproom` installs all of them, or `lamproom-<app>-bin` one at a time, once you add [pkgbuilds](https://github.com/Lamproom/pkgbuilds#install) to your paru config. The AUR isn't taking new accounts right now; the packages go there under the same names when it does. On Windows and macOS, and to build from source, see each app's README.
 
 To see the whole bar running together, it's in my [dotfiles](https://github.com/NathanielInman/dotfiles).
