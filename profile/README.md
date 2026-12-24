@@ -6,6 +6,8 @@
   </picture>
 </p>
 
+<p align="center"><a href="https://lamproom.github.io/"><b>Docs</b></a>: setup, every command and every config key for each app.</p>
+
 A railway's lamp room was where the signal lamps were cleaned, trimmed and lit. This one keeps the lamps in [Gantry](https://github.com/Lamproom/gantry), my Wayland bar.
 
 Each app here puts one lamp in the bar. Click it and a drawer slides out of that icon with the rest: what the machine is doing, what's building, which secrets an agent holds right now. They're built for Arch and Hyprland first, and most of them also run on macOS and Windows. They also talk to each other. Opening one drawer closes whichever one was open, a meeting that ends in Logbook queues its transcript in Switchyard behind any build, and Layover won't start the screensaver while Logbook is on air.
