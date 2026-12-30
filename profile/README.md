@@ -14,7 +14,7 @@ Each app here puts one lamp in the bar. Click it and a drawer slides out of that
 
 | Mark | App | The lamp |
 | :---: |---|---|
-| <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/roundhouse/mark.svg" width="32" alt="Roundhouse"> | [Roundhouse](https://github.com/Lamproom/roundhouse) | The whole machine in one lamp: CPU, GPU, pressure, disks, shares and the build queue |
+| <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/roundhouse/mark.svg" width="32" alt="Roundhouse"> | [Roundhouse](https://github.com/Lamproom/roundhouse) | The whole machine in one lamp: CPU, GPU, pressure, disks, shares and network |
 | <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/switchyard/mark.svg" width="32" alt="Switchyard"> | [Switchyard](https://github.com/Lamproom/switchyard) | A dispatch board for the scripts you keep writing: builds, launches and deploys |
 | <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/waybill/mark.svg" width="32" alt="Waybill"> | [Waybill](https://github.com/Lamproom/waybill) | A Taskwarrior board for a desk where agents do the building |
 | <img src="https://raw.githubusercontent.com/Lamproom/brand/main/marks/credential-broker/mark.svg" width="32" alt="Signal Box"> | [Signal Box](https://github.com/Lamproom/credential-broker) | Agents run commands with your secrets but never see them, and you approve with a YubiKey touch |
